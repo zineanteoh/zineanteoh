@@ -35,11 +35,11 @@ Let's connect!
 <h3>My recent activity</h3>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#168](https://github.com/kohrachel/kohrachel.com/issues/168) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-2. ❗ Opened issue [#165](https://github.com/kohrachel/kohrachel.com/issues/165) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-3. ❗ Opened issue [#164](https://github.com/kohrachel/kohrachel.com/issues/164) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-4. 🗣 Commented on [#123](https://github.com/kohrachel/kohrachel.com/pull/123#issuecomment-6945081408) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-5. 🗣 Commented on [#63](https://github.com/kohrachel/kohrachel.com/pull/63#issuecomment-6817833091) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+1. 🗣 Commented on [#83](https://github.com/kohrachel/kohrachel.com/issues/83#issuecomment-7313796771) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+2. ❗ Opened issue [#177](https://github.com/kohrachel/kohrachel.com/issues/177) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+3. ❗ Opened issue [#176](https://github.com/kohrachel/kohrachel.com/issues/176) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+4. ❗ Opened issue [#175](https://github.com/kohrachel/kohrachel.com/issues/175) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+5. ❗ Opened issue [#168](https://github.com/kohrachel/kohrachel.com/issues/168) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
 <!--END_SECTION:activity-->
 
 ![](./profile-3d-contrib/profile-night-rainbow.svg)
