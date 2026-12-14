@@ -35,11 +35,11 @@ Let's connect!
 <h3>My recent activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#198](https://github.com/kohrachel/kohrachel.com/pull/198) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-2. 🔒 Closed issue [#190](https://github.com/kohrachel/kohrachel.com/issues/190) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-3. 🔒 Closed issue [#191](https://github.com/kohrachel/kohrachel.com/issues/191) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-4. 💪 Opened PR [#199](https://github.com/kohrachel/kohrachel.com/pull/199) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
-5. 💪 Opened PR [#198](https://github.com/kohrachel/kohrachel.com/pull/198) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+1. 💪 Opened PR [#201](https://github.com/kohrachel/kohrachel.com/pull/201) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+2. 🎉 Merged PR [#198](https://github.com/kohrachel/kohrachel.com/pull/198) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+3. 🔒 Closed issue [#190](https://github.com/kohrachel/kohrachel.com/issues/190) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+4. 🔒 Closed issue [#191](https://github.com/kohrachel/kohrachel.com/issues/191) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
+5. 💪 Opened PR [#199](https://github.com/kohrachel/kohrachel.com/pull/199) in [kohrachel/kohrachel.com](https://github.com/kohrachel/kohrachel.com)
 <!--END_SECTION:activity-->
 
 ![](./profile-3d-contrib/profile-night-rainbow.svg)
